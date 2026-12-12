@@ -6,7 +6,6 @@
   "sites": [
     {"key": "豆瓣","name": "豆瓣 • 首页","type": 3,"api": "csp_Douban","searchable": 0},
     {"key": "预告","name": "新片 • 预告","type": 3,"api": "csp_YGP","searchable": 0},
-
 {
             "key": "新韩剧网",
             "name": "新韩剧网",
@@ -335,6 +334,12 @@
             "name": "한국채널",
             "type": 0,
             "url": "./韩国.m3u"
+    },
+       {
+
+            "name": "日本频道",
+            "type": 0,
+            "url": "https://0i4neux01.charandom.blog/stream/master.m3u?mode=hls&pass=EPCTE-80E08-XJK46-3KPQT"
     }
 
 
